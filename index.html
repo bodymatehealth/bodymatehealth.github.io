@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bodymate Health · Health logbook for Android</title>
+  <meta name="description" content="Bodymate Health is a simple Android logbook for blood pressure, blood glucose, weight and BMI, heart rate, water and steps. Your records stay on your phone.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js" defer></script>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="./"><img src="favicon.svg" alt="" width="32" height="32"><span>Bodymate Health</span></a>
+    <button class="lang-switch" type="button" data-switch-lang>
+      <span lang="en">中文</span><span lang="zh-CN">English</span>
+    </button>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <h1>
+          <span lang="en">A health logbook that <em>stays on your phone</em>.</span>
+          <span lang="zh-CN">一本只留在<em>你手机里</em>的健康记录本。</span>
+        </h1>
+        <p class="lede">
+          <span lang="en">Write down blood pressure, glucose, weight, heart rate, water and steps in a few taps. See how they change over weeks and months, and get a nudge when it's time to record.</span>
+          <span lang="zh-CN">点几下就能记下血压、血糖、体重、心率、饮水和步数，看它们按周、按月怎么变化，到点了还会提醒你记录。</span>
+        </p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.bodymatehealth.app">
+          <span lang="en">Get it on Google Play</span><span lang="zh-CN">在 Google Play 下载</span>
+        </a>
+        <span class="cta-note">
+          <span lang="en">Free. No account, no ads.</span><span lang="zh-CN">免费，无需账号，没有广告。</span>
+        </span>
+      </div>
+
+      <figure class="logbook" aria-label="Example log entries">
+        <div class="logbook-head">
+          <span class="logbook-title"><span lang="en">Today</span><span lang="zh-CN">今天</span></span>
+          <span class="logbook-date"><span lang="en">Example</span><span lang="zh-CN">示例</span></span>
+        </div>
+        <svg class="pulse" viewBox="0 0 400 64" aria-hidden="true" preserveAspectRatio="none">
+          <path d="M0 38 H118 L130 38 L141 12 L156 58 L168 26 L178 38 H258 L268 38 L278 18 L291 54 L301 30 L310 38 H400"/>
+        </svg>
+        <ul class="entries">
+          <li><time>07:40</time><span class="what"><span lang="en">Blood pressure</span><span lang="zh-CN">血压</span></span><span class="val">118/76<small>mmHg</small></span></li>
+          <li><time>07:45</time><span class="what"><span lang="en">Glucose · fasting</span><span lang="zh-CN">血糖 · 空腹</span></span><span class="val">5.2<small>mmol/L</small></span></li>
+          <li><time>12:10</time><span class="what"><span lang="en">Water</span><span lang="zh-CN">饮水</span></span><span class="val">1,200<small>mL</small></span></li>
+          <li><time>21:30</time><span class="what"><span lang="en">Weight</span><span lang="zh-CN">体重</span></span><span class="val">68.4<small>kg</small></span></li>
+        </ul>
+      </figure>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <h2><span lang="en">What you can record</span><span lang="zh-CN">可以记录什么</span></h2>
+        <p>
+          <span lang="en">Six kinds of readings. Switch between metric and imperial units at any time; your saved records never change.</span>
+          <span lang="zh-CN">六类数据。公制和英制单位随时切换，已保存的记录不会被改动。</span>
+        </p>
+        <div class="kinds">
+          <div class="kind">
+            <h3><span lang="en">Blood pressure</span><span lang="zh-CN">血压</span></h3>
+            <p><span lang="en">Systolic, diastolic and an optional pulse.</span><span lang="zh-CN">收缩压、舒张压，可附带脉搏。</span></p>
+            <span class="unit">mmHg</span>
+          </div>
+          <div class="kind">
+            <h3><span lang="en">Blood glucose</span><span lang="zh-CN">血糖</span></h3>
+            <p><span lang="en">Mark it fasting, before or after a meal, or before sleep.</span><span lang="zh-CN">可标注空腹、餐前、餐后或睡前。</span></p>
+            <span class="unit">mmol/L · mg/dL</span>
+          </div>
+          <div class="kind">
+            <h3><span lang="en">Weight &amp; BMI</span><span lang="zh-CN">体重和 BMI</span></h3>
+            <p><span lang="en">BMI is worked out from the height you enter.</span><span lang="zh-CN">根据你填的身高自动算出 BMI。</span></p>
+            <span class="unit">kg · lb</span>
+          </div>
+          <div class="kind">
+            <h3><span lang="en">Heart rate</span><span lang="zh-CN">心率</span></h3>
+            <p><span lang="en">Enter the reading from your own monitor.</span><span lang="zh-CN">填写你用血压计或手环测得的读数。</span></p>
+            <span class="unit">bpm</span>
+          </div>
+          <div class="kind">
+            <h3><span lang="en">Water</span><span lang="zh-CN">饮水</span></h3>
+            <p><span lang="en">Add a glass from the home screen and watch the day's total.</span><span lang="zh-CN">首页一键加一杯，看当天喝了多少。</span></p>
+            <span class="unit">mL · fl oz</span>
+          </div>
+          <div class="kind">
+            <h3><span lang="en">Steps</span><span lang="zh-CN">步数</span></h3>
+            <p><span lang="en">Write down your daily total and track it against a goal.</span><span lang="zh-CN">记下每天的总步数，对照每日目标。</span></p>
+            <span class="unit">steps</span>
+          </div>
+        </div>
+
+        <div class="also">
+          <div>
+            <h3><span lang="en">Trends</span><span lang="zh-CN">趋势</span></h3>
+            <p><span lang="en">Charts for the last 7 days, 30 days or 12 months. Tap a day to see its entries.</span><span lang="zh-CN">近 7 天、30 天、12 个月的图表，点某一天就能看到当天的记录。</span></p>
+          </div>
+          <div>
+            <h3><span lang="en">Reminders</span><span lang="zh-CN">提醒</span></h3>
+            <p><span lang="en">Pick what to record, the time and the days. Tap the notification to start a new entry.</span><span lang="zh-CN">选好要记录的项目、时间和星期，点通知就能直接新增一条。</span></p>
+          </div>
+          <div>
+            <h3><span lang="en">Answers offline</span><span lang="zh-CN">离线常见问题</span></h3>
+            <p><span lang="en">Common questions about measuring at home, readable without a connection.</span><span lang="zh-CN">居家测量的常见疑问，不联网也能看。</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2><span lang="en">Where your data lives</span><span lang="zh-CN">你的数据放在哪里</span></h2>
+        <p>
+          <span lang="en">On your phone, and nowhere else.</span>
+          <span lang="zh-CN">只在你的手机上，别的地方都没有。</span>
+        </p>
+        <ul class="facts">
+          <li><strong><span lang="en">No account</span><span lang="zh-CN">不用注册</span></strong><span><span lang="en">Open the app and start recording.</span><span lang="zh-CN">打开就能记。</span></span></li>
+          <li><strong><span lang="en">No internet access</span><span lang="zh-CN">不联网</span></strong><span><span lang="en">The app does not request network permission.</span><span lang="zh-CN">应用不申请网络权限。</span></span></li>
+          <li><strong><span lang="en">No ads or trackers</span><span lang="zh-CN">没有广告和追踪</span></strong><span><span lang="en">No advertising or analytics SDKs.</span><span lang="zh-CN">不含任何广告或统计 SDK。</span></span></li>
+          <li><strong><span lang="en">Not in cloud backup</span><span lang="zh-CN">不进云备份</span></strong><span><span lang="en">Records are excluded from Android backup and device transfer.</span><span lang="zh-CN">记录不参与安卓云备份和换机迁移。</span></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <p class="note">
+          <span lang="en"><strong>Not a medical device.</strong> Bodymate Health is for personal record keeping. It does not measure, diagnose, treat or prevent any condition. Talk to a healthcare professional about your readings, and in an emergency call your local emergency number.</span>
+          <span lang="zh-CN"><strong>非医疗器械。</strong>健康伴侣仅用于个人记录，不测量、不诊断、不治疗也不预防任何疾病。请和专业医护人员讨论你的读数；遇到紧急情况请拨打当地急救电话。</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="privacy/"><span lang="en">Privacy policy</span><span lang="zh-CN">隐私政策</span></a>
+        <a href="mailto:sk01022897466@gmail.com"><span lang="en">Contact</span><span lang="zh-CN">联系我们</span></a>
+      </nav>
+      <span>© 2026 Bodymate Health</span>
+    </div>
+  </footer>
+</body>
+</html>
